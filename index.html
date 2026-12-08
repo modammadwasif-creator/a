@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darisha Rehmat | Frontend Developer & AI/ML Intern</title>
+  <meta name="description" content="Portfolio of Darisha Rehmat — BS Software Engineering student at Iqra University, AI/ML Intern at Syslab.ai and aspiring frontend developer." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph (Facebook, LinkedIn, WhatsApp link previews) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Darisha Rehmat | Frontend Developer & AI/ML Intern" />
+  <meta property="og:description" content="BS Software Engineering student at Iqra University, AI/ML Intern at Syslab.ai — portfolio of frontend, Python, and machine learning projects." />
+  <meta property="og:image" content="profile.png" />
+  <meta property="og:url" content="https://darisharehmat.github.io/myportfolio-js/" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Darisha Rehmat | Frontend Developer & AI/ML Intern" />
+  <meta name="twitter:description" content="BS Software Engineering student at Iqra University, AI/ML Intern at Syslab.ai — portfolio of frontend, Python, and machine learning projects." />
+  <meta name="twitter:image" content="profile.png" />
+
+  <!-- PWA manifest -->
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#16324F" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Darisha Rehmat",
+    "jobTitle": "Frontend Developer & AI/ML Intern",
+    "url": "https://darisharehmat.github.io/myportfolio-js/",
+    "email": "mailto:darisharehmat@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Karachi",
+      "addressCountry": "PK"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Iqra University"
+    },
+    "sameAs": [
+      "https://github.com/DarishaRehmat",
+      "https://www.linkedin.com/in/darisharehmat"
+    ],
+    "knowsAbout": [
+      "Front-End Development",
+      "Machine Learning",
+      "Python",
+      "JavaScript",
+      "Computer Vision"
+    ]
+  }
+  </script>
+</head>
+<body class="is-dark-mode">
+  <div class="scroll-progress js-scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="#home" class="logo">DRkk<span class="logo__dot">!</span></a>
+
+      <div class="header-actions">
+        <!-- Dark mode toggle: JavaScript reads clicks, toggles a class, updates text -->
+        <button type="button" class="theme-toggle js-theme-toggle" aria-label="Toggle dark mode">🌙</button>
+
+        <!-- Checkbox-driven hamburger toggle: pure CSS for open/close -->
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+        <label for="nav-toggle" class="nav-toggle__label" aria-label="Open menu">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </label>
+
+        <nav class="nav" aria-label="Main navigation">
+          <ul class="nav__list">
+            <li><a href="#about" class="nav__link js-nav-link">About</a></li>
+            <li><a href="#experience" class="nav__link js-nav-link">Background</a></li>
+            <li><a href="#projects" class="nav__link js-nav-link">Projects</a></li>
+            <li><a href="#skills" class="nav__link js-nav-link">Skills</a></li>
+            <li><a href="#contact" class="nav__link js-nav-link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero">
+      <div class="hero__layout">
+        <div class="hero__grid">
+          <span class="tag">SOFTWARE ENGINEERING STUDENT · AI/ML INTERN</span>
+          <p class="hero__greeting js-greeting"></p>
+          <h1 class="hero__title">
+            Darisha Rehmat
+          </h1>
+          <p class="hero__role js-typing-text">Frontend Developer | AI/ML Intern @ Syslab.ai</p>
+          <p class="hero__subtitle">
+            Software Engineering student at Iqra University with hands-on
+            experience in front-end web development, applied machine
+            learning, and Python programming. Currently an AI/ML Intern
+            at Syslab.ai, gaining practical experience in Machine Learning,
+            Computer Vision, and Streamlit. Strong foundation in Java, C,
+            and Data Structures &amp; Algorithms.
+          </p>
+          <div class="hero__actions">
+            <a href="Darisha_Rehmat_Resume.pdf" class="btn btn--primary" download>Download Resume</a>
+            <a href="#projects" class="btn btn--ghost">View my projects</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+            <a href="https://github.com/DarishaRehmat" class="btn btn--ghost" target="_blank" rel="noopener">GitHub</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero__stat"><span class="hero__stat-num">5+</span><span class="hero__stat-label">Projects Built</span></div>
+            <div class="hero__stat"><span class="hero__stat-num">6</span><span class="hero__stat-label">Certifications</span></div>
+            <div class="hero__stat"><span class="hero__stat-num">4</span><span class="hero__stat-label">Internships</span></div>
+            <div class="hero__stat"><span class="hero__stat-num">1</span><span class="hero__stat-label">Research Paper</span></div>
+          </div>
+        </div>
+
+        <div class="hero__photo-wrap">
+          <div class="hero__photo-ring">
+            <img
+              class="hero__photo"
+              src="profile.png"
+              alt="Portrait photo of Darisha Rehmat"
+              width="220"
+              height="220"
+              loading="eager"
+            />
+          </div>
+          <div class="hero__tech-badges">
+            <span>Python</span><span>HTML5</span><span>CSS3</span><span>JS</span><span>Streamlit</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="content" id="about">
+      <div class="section-head reveal">
+        <span class="tag">01 — ABOUT</span>
+        <h2 class="section-title">A little about me</h2>
+      </div>
+      <p class="about-text reveal">
+        Software Engineering student at Iqra University with hands-on
+        experience in front-end web development, applied machine learning,
+        and Python programming. Currently an AI/ML Intern at Syslab.ai,
+        gaining practical, hands-on experience in Machine Learning,
+        Computer Vision, and Streamlit. Strong foundation in Java, C,
+        SQL, and Data Structures &amp; Algorithms. Published IEEE-format
+        research on fraud detection and completed three remote internships
+        applying core programming skills to real-world tasks.
+      </p>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="content" id="experience">
+      <div class="section-head reveal">
+        <span class="tag">02 — EXPERIENCE</span>
+        <h2 class="section-title">Where I've worked</h2>
+      </div>
+
+      <ul class="timeline">
+        <li class="timeline__item reveal">
+          <span class="timeline__marker" aria-hidden="true"></span>
+          <div class="timeline__body">
+            <h3 class="timeline__role">AI/ML Intern <span class="skill skill--learning" style="margin-left:8px; vertical-align:middle;">Currently Learning</span></h3>
+            <p class="timeline__org">Syslab.ai · July 2026 – Present</p>
+            <p class="timeline__desc">
+              Researching Machine Learning and Computer Vision concepts, and
+              learning supervised and unsupervised learning algorithms.
+              Exploring Streamlit for building AI dashboards, and assisting
+              in dataset research and preparation for AI-based applications
+              — including studying Computer Vision techniques for an online
+              interview monitoring research project. Collaborating with AI
+              engineers and learning industry workflows along the way.
+            </p>
+          </div>
+        </li>
+
+        <li class="timeline__item reveal">
+          <span class="timeline__marker" aria-hidden="true"></span>
+          <div class="timeline__body">
+            <h3 class="timeline__role">Frontend Development Intern</h3>
+            <p class="timeline__org">DecodeLabs (Remote) · May 2026 – Jun 2026</p>
+            <p class="timeline__desc">
+              Completed the DecodeLabs Virtual Internship Program in
+              Frontend Development, applying hands-on skills across
+              real-world projects and collaborative tasks.
+            </p>
+          </div>
+        </li>
+
+        <li class="timeline__item reveal">
+          <span class="timeline__marker" aria-hidden="true"></span>
+          <div class="timeline__body">
+            <h3 class="timeline__role">Python Programming Intern</h3>
+            <p class="timeline__org">CodeAlpha (Remote) · Apr 2026 – May 2026</p>
+            <p class="timeline__desc">
+              Completed hands-on tasks and projects using Python, applying
+              core programming logic and problem-solving skills. Gained
+              exposure to industry-style project workflows and deadlines.
+            </p>
+          </div>
+        </li>
+
+        <li class="timeline__item reveal">
+          <span class="timeline__marker" aria-hidden="true"></span>
+          <div class="timeline__body">
+            <h3 class="timeline__role">Web Developer Intern</h3>
+            <p class="timeline__org">Designs Expertise (Remote) · Aug 2025 – Nov 2025</p>
+            <p class="timeline__desc">
+              Worked on web development tasks using HTML, CSS, PHP, and
+              WordPress; supported client communication. Assisted in digital
+              marketing efforts including content planning and basic SEO.
+            </p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="content" id="education">
+      <div class="section-head reveal">
+        <span class="tag">03 — EDUCATION</span>
+        <h2 class="section-title">Where I've studied</h2>
+      </div>
+
+      <ul class="timeline">
+        <li class="timeline__item reveal">
+          <span class="timeline__marker" aria-hidden="true"></span>
+          <div class="timeline__body">
+            <h3 class="timeline__role">BS Software Engineering</h3>
+            <p class="timeline__org">Iqra University, Karachi · 2024 – Present</p>
+            <p class="timeline__desc">CGPA: 3.6 / 4.0</p>
+          </div>
+        </li>
+
+        <li class="timeline__item reveal">
+          <span class="timeline__marker" aria-hidden="true"></span>
+          <div class="timeline__body">
+            <h3 class="timeline__role">Intermediate (Pre-Engineering)</h3>
+            <p class="timeline__org">Govt. Girls Degree College · 2023 – 2024</p>
+            <p class="timeline__desc">87%</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="content" id="projects">
+      <div class="section-head reveal">
+        <span class="tag">04 — PROJECTS</span>
+        <h2 class="section-title">Things I've built</h2>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <button type="button" class="filter-btn is-active js-filter-btn" data-filter="all">All</button>
+        <button type="button" class="filter-btn js-filter-btn" data-filter="web">Web</button>
+        <button type="button" class="filter-btn js-filter-btn" data-filter="java">Java</button>
+        <button type="button" class="filter-btn js-filter-btn" data-filter="ml">Machine Learning</button>
+      </div>
+
+      <div class="content__grid js-project-grid">
+
+        <article class="card reveal" data-category="java">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="40" height="40">
+              <circle cx="20" cy="20" r="13" fill="none" stroke="var(--color-blueprint)" stroke-width="3"/>
+              <line x1="29" y1="29" x2="40" y2="40" stroke="var(--color-accent)" stroke-width="3" stroke-linecap="round"/>
+              <path d="M14 20 L18 24 L27 15" fill="none" stroke="var(--color-blueprint)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Java · SQLite</span>
+            <h3 class="card__title">Roman Urdu Autocomplete System</h3>
+            <p class="card__text">
+              A Trie-based autocomplete engine using Trie, HashMap, Dynamic
+              Programming, and SQLite with a 4-layer fallback search.
+            </p>
+            <a href="https://github.com/DarishaRehmat/AutocompleteusingTrieandHashmap" class="card__link" target="_blank" rel="noopener">View on GitHub →</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-category="ml">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="40" height="40">
+              <path d="M24 6 L38 12 V24 C38 34 32 40 24 42 C16 40 10 34 10 24 V12 Z" fill="none" stroke="var(--color-blueprint)" stroke-width="2.5" stroke-linejoin="round"/>
+              <polyline points="17,25 22,30 32,18" fill="none" stroke="var(--color-accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">Machine Learning · Research</span>
+            <h3 class="card__title">Credit Card Fraud Detection</h3>
+            <p class="card__text">
+              A fraud detection pipeline using Logistic Regression, Decision
+              Tree, K-Means Clustering, and Apriori Association Rule Mining
+              on 100,000 transaction records. Published as an IEEE-format
+              research paper.
+            </p>
+            <a href="https://www.researchgate.net/publication/408574165" class="card__link" target="_blank" rel="noopener">Read the paper →</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-category="web">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="40" height="40">
+              <circle cx="24" cy="22" r="14" fill="none" stroke="var(--color-blueprint)" stroke-width="2.5"/>
+              <circle cx="24" cy="22" r="5" fill="none" stroke="var(--color-accent)" stroke-width="2.5"/>
+              <line x1="24" y1="36" x2="24" y2="41" stroke="var(--color-blueprint)" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">HTML · CSS · JavaScript</span>
+            <h3 class="card__title">Foodie Web App</h3>
+            <p class="card__text">
+              A responsive food ordering interface with interactive UI
+              components, with front-end functionality implemented using
+              JavaScript.
+            </p>
+            <a href="https://github.com/DarishaRehmat/Foodiewebapp" class="card__link" target="_blank" rel="noopener">View on GitHub →</a>
+          </div>
+        </article>
+
+        <article class="card reveal" data-category="web">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="40" height="40">
+              <rect x="7" y="11" width="34" height="26" rx="3" fill="none" stroke="var(--color-blueprint)" stroke-width="2.5"/>
+              <line x1="7" y1="18" x2="41" y2="18" stroke="var(--color-blueprint)" stroke-width="2.5"/>
+              <circle cx="12" cy="14.5" r="1.4" fill="var(--color-accent)"/>
+              <circle cx="16" cy="14.5" r="1.4" fill="var(--color-accent)"/>
+              <path d="M13 25 L18 29 L13 33" fill="none" stroke="var(--color-accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <line x1="21" y1="33" x2="30" y2="33" stroke="var(--color-blueprint)" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="card__body">
+            <span class="card__tag">HTML · CSS · JavaScript</span>
+            <h3 class="card__title">Transmission Contact Form</h3>
+            <p class="card__text">
+              A contact form with a twist — instead of the usual glassy
+              card design, this uses a "mission control" console concept
+              where form submissions play out like a live terminal log. Features
+              real-time client-side validation, floating label inputs,
+              honeypot spam protection, and full responsiveness built
+              with plain HTML, CSS &amp; JavaScript.
+            </p>
+            <a href="https://github.com/DarishaRehmat/transmission-contact-form" class="card__link" target="_blank" rel="noopener">View on GitHub →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ GITHUB ACTIVITY ============ -->
+    <section class="content" id="github-activity">
+      <div class="section-head section-head--centered reveal">
+        <span class="tag">⚡ Live from GitHub</span>
+        <h2 class="section-title section-title--centered">GitHub Activity</h2>
+        <p class="section-sub">Real, live stats pulled directly from my GitHub profile.</p>
+      </div>
+      <div class="github-stats reveal">
+        <img
+          src="https://github-readme-stats.vercel.app/api?username=DarishaRehmat&show_icons=true&theme=transparent&hide_border=true&title_color=3B82F6&icon_color=38BDF8&text_color=8B93A7&hide_rank=false"
+          alt="Darisha Rehmat's GitHub stats"
+          loading="lazy"
+          class="github-stats__img"
+        />
+        <img
+          src="https://streak-stats.demolab.com/?user=DarishaRehmat&theme=transparent&hide_border=true&ring=3B82F6&fire=38BDF8&currStreakLabel=3B82F6"
+          alt="Darisha Rehmat's GitHub streak stats"
+          loading="lazy"
+          class="github-stats__img"
+        />
+      </div>
+      <p class="github-stats__note">Updates automatically — no manual editing needed as new commits happen.</p>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="skills" id="skills">
+      <div class="section-head section-head--centered reveal">
+        <span class="tag">✦ My Expertise</span>
+        <h2 class="section-title section-title--centered">Skills &amp; Technologies</h2>
+        <p class="section-sub">A look at the tools and concepts I work with, grouped by area.</p>
+      </div>
+
+      <div class="skills__cards">
+
+      <div class="skills__group skills__group--card reveal">
+        <h3 class="skills__group-title">AI / ML</h3>
+        <ul class="skills__rows">
+          <li class="skill-row reveal"><span class="skill-row__icon">Py</span><span class="skill-row__name">Python</span><span class="skill-row__bar"></span></li>
+          <li class="skill-row reveal"><span class="skill-row__icon">SQ</span><span class="skill-row__name">SQL</span><span class="skill-row__bar"></span></li>
+          <li class="skill-row reveal"><span class="skill-row__icon">GC</span><span class="skill-row__name">Google Colab</span><span class="skill-row__bar"></span></li>
+          <li class="skill-row reveal"><span class="skill-row__icon">St</span><span class="skill-row__name">Streamlit</span><span class="skill-row__bar"></span></li>
+        </ul>
+      </div>
+
+      <div class="skills__group skills__group--card reveal">
+        <h3 class="skills__group-title">Front-End</h3>
+        <ul class="skills__rows">
+          <li class="skill-row reveal"><span class="skill-row__icon">H5</span><span class="skill-row__name">HTML5</span><span class="skill-row__bar"></span></li>
+          <li class="skill-row reveal"><span class="skill-row__icon">C3</span><span class="skill-row__name">CSS3</span><span class="skill-row__bar"></span></li>
+          <li class="skill-row reveal"><span class="skill-row__icon">JS</span><span class="skill-row__name">JavaScript</span><span class="skill-row__bar"></span></li>
+          <li class="skill-row reveal"><span class="skill-row__icon">RD</span><span class="skill-row__name">Responsive Design</span><span class="skill-row__bar"></span></li>
+        </ul>
+      </div>
+
+      <div class="skills__group skills__group--card reveal">
+        <h3 class="skills__group-title">Languages</h3>
+        <ul class="skills__rows">
+          <li class="skill-row reveal"><span class="skill-row__icon">Ja</span><span class="skill-row__name">Java</span><span class="skill-row__bar"></span></li>
+          <li class="skill-row reveal"><span class="skill-row__icon">C</span><span class="skill-row__name">C</span><span class="skill-row__bar"></span></li>
+          <li class="skill-row reveal"><span class="skill-row__icon">Py</span><span class="skill-row__name">Python</span><span class="skill-row__bar"></span></li>
+        </ul>
+      </div>
+
+      <div class="skills__group skills__group--card reveal">
+        <h3 class="skills__group-title">Tools</h3>
+        <ul class="skills__rows">
+          <li class="skill-row reveal"><span class="skill-row__icon">Gi</span><span class="skill-row__name">Git</span><span class="skill-row__bar"></span></li>
+          <li class="skill-row reveal"><span class="skill-row__icon">Gh</span><span class="skill-row__name">GitHub</span><span class="skill-row__bar"></span></li>
+          <li class="skill-row reveal"><span class="skill-row__icon">VS</span><span class="skill-row__name">VS Code</span><span class="skill-row__bar"></span></li>
+          <li class="skill-row reveal"><span class="skill-row__icon">GC</span><span class="skill-row__name">Google Colab</span><span class="skill-row__bar"></span></li>
+          <li class="skill-row reveal"><span class="skill-row__icon">Ca</span><span class="skill-row__name">Canva</span><span class="skill-row__bar"></span></li>
+        </ul>
+      </div>
+
+      </div>
+
+      <div class="skills__group reveal">
+        <h3 class="skills__group-title">Core Concepts</h3>
+        <ul class="skills__list">
+          <li class="skill">Data Structures &amp; Algorithms</li>
+          <li class="skill">OOP</li>
+          <li class="skill">Machine Learning Fundamentals</li>
+        </ul>
+      </div>
+
+      <div class="skills__group reveal">
+        <h3 class="skills__group-title">Soft Skills</h3>
+        <ul class="skills__list js-skills-list">
+          <li class="skill">Problem Solving</li>
+          <li class="skill">Communication</li>
+          <li class="skill">Time Management</li>
+          <li class="skill">Team Collaboration</li>
+          <li class="skill">Adaptability</li>
+        </ul>
+      </div>
+
+      <div class="skills__form">
+        <input
+          type="text"
+          class="skills__input js-skill-input"
+          placeholder="Add another skill..."
+          aria-label="Add a new skill"
+          maxlength="24"
+        />
+        <button type="button" class="btn btn--primary js-add-skill">Add</button>
+      </div>
+      <p class="skills__hint">Tip: click a skill you just added to remove it.</p>
+    </section>
+
+    <!-- ============ CURRENTLY LEARNING ============ -->
+    <section class="content" id="learning">
+      <div class="section-head reveal">
+        <span class="tag">06 — GROWING</span>
+        <h2 class="section-title">Currently learning</h2>
+      </div>
+      <p class="about-text about-text--spaced reveal">
+        Skills I'm actively building right now, beyond what's already in
+        my toolkit above.
+      </p>
+      <ul class="skills__list reveal">
+        <li class="skill skill--learning">Full-Stack Development</li>
+        <li class="skill skill--learning">OpenCV / Computer Vision</li>
+        <li class="skill skill--learning">Advanced NumPy &amp; Pandas</li>
+        <li class="skill skill--learning">Kaggle Competitions</li>
+      </ul>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="content" id="certifications">
+      <div class="section-head reveal">
+        <span class="tag">07 — CERTIFICATIONS</span>
+        <h2 class="section-title">Certifications &amp; learning</h2>
+      </div>
+
+      <ul class="cert-list">
+        <li class="cert-list__item reveal">Claude Code in Action — Anthropic (2026)</li>
+        <li class="cert-list__item reveal">Claude 101 — Anthropic</li>
+        <li class="cert-list__item reveal">Data Science and Analytics — HP LIFE (2025)</li>
+        <li class="cert-list__item reveal">Agile Project Management — HP LIFE (2025)</li>
+        <li class="cert-list__item reveal">AI for Beginners — HP LIFE (2025)</li>
+        <li class="cert-list__item reveal">Dev 2: Buildathon, SkillVerse 2026 — Iqra University</li>
+      </ul>
+
+      <div class="section-head section-head--spaced">
+        <h3 class="section-title cert-subtitle">Languages</h3>
+      </div>
+      <ul class="skills__list">
+        <li class="skill">Urdu — Native</li>
+        <li class="skill">English — Professional Working Proficiency</li>
+      </ul>
+    </section>
+
+    <!-- ============ CONTACT FORM ============ -->
+    <section class="content" id="contact">
+      <div class="section-head reveal">
+        <span class="tag">08 — GET IN TOUCH</span>
+        <h2 class="section-title">Send me a message</h2>
+      </div>
+
+      <form class="contact-form js-contact-form reveal" novalidate>
+        <!-- Honeypot: invisible to real users, bots often fill it in -->
+        <input type="text" name="_gotcha" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+        <div class="form-field">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" id="name" name="name" class="form-input js-field" data-error="Please enter your name." />
+          <p class="form-error js-error" id="name-error"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" id="email" name="email" class="form-input js-field" data-error="Please enter a valid email address." />
+          <p class="form-error js-error" id="email-error"></p>
+        </div>
+
+        <div class="form-field">
+          <label for="message" class="form-label">Message</label>
+          <textarea id="message" name="message" class="form-input form-textarea js-field" rows="5" data-error="Message should be at least 10 characters."></textarea>
+          <p class="form-error js-error" id="message-error"></p>
+        </div>
+
+        <button type="submit" class="btn btn--primary js-form-submit">Send message</button>
+
+        <p class="form-success js-form-success" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="footer-block">
+        <h2 class="footer-title">Let's connect</h2>
+        <p class="footer-text">Building at the intersection of front-end engineering and applied AI — always learning, always shipping.</p>
+      </div>
+
+      <div class="footer-block">
+        <p class="footer-contact">📍 Karachi, Pakistan</p>
+        <p class="footer-contact">📞 0322-1442084</p>
+        <p class="footer-contact">
+          ✉ <button type="button" class="js-copy-email copy-email-btn">darisharehmat@gmail.com</button>
+        </p>
+        <p class="footer-contact">GitHub: <a href="https://github.com/DarishaRehmat" target="_blank" rel="noopener">github.com/DarishaRehmat</a></p>
+        <p class="footer-contact">LinkedIn: <a href="https://www.linkedin.com/in/darisharehmat" target="_blank" rel="noopener">linkedin.com/in/darisharehmat</a></p>
+      </div>
+    </div>
+    <p class="footer-copy">© <span class="js-year">2026</span> Darisha Rehmat.</p>
+    <p class="footer-copy js-view-count"></p>
+  </footer>
+
+  <div class="custom-cursor js-cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring js-cursor-ring" aria-hidden="true"></div>
+
+  <button type="button" class="scroll-top js-scroll-top" aria-label="Scroll back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
